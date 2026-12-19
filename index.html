@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayor's Monitor | MSWDO – Vinzons</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <main class="login-screen" id="login-screen">
+    <div class="login-card">
+      <div class="login-card-header">
+        <img src="mswdo-logo.png" alt="MSWDO Vinzons Logo" class="login-logo" />
+        <p class="login-system-label">EVACUEE MANAGEMENT SYSTEM</p>
+        <h1 class="login-title">MSWDO - Vinzons</h1>
+      </div>
+      <div class="login-card-body">
+        <button class="login-btn" id="login-btn" type="button">Login</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="dashboard" id="dashboard" hidden>
+    <header class="header">
+      <div class="header-left">
+        <div class="logo-badge">MV</div>
+        <div>
+          <h1>MSWDO – Vinzons Evacuation Monitor</h1>
+          <p class="subtitle" id="event-name">Loading active event...</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="last-updated" id="last-updated">Updating...</span>
+        <button class="refresh-btn" id="refresh-btn" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <section class="cards-grid">
+      <article class="card card-primary">
+        <span class="card-label">Total Evacuees</span>
+        <strong class="card-value" id="total-evacuees">--</strong>
+        <span class="card-sub" id="total-households">-- households</span>
+      </article>
+
+      <article class="card card-accent">
+        <span class="card-label">Relief Packs Distributed</span>
+        <strong class="card-value" id="relief-packs">--</strong>
+        <span class="card-sub">Issued relief stubs</span>
+      </article>
+
+      <article class="card">
+        <span class="card-label">Evacuation Centers</span>
+        <strong class="card-value" id="total-centers">--</strong>
+        <span class="card-sub" id="active-centers">-- with evacuees</span>
+      </article>
+    </section>
+
+    <section class="chart-section">
+      <div class="chart-header">
+        <h2>Evacuees per Evacuation Center</h2>
+        <span class="chart-note">Live count of individuals currently evacuated</span>
+      </div>
+      <div class="chart-wrapper">
+        <canvas id="evacueesChart"></canvas>
+      </div>
+      <p class="error-banner" id="error-banner" hidden></p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
