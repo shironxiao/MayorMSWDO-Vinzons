@@ -4,7 +4,7 @@ const SUPABASE_ANON_KEY =
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-const REFRESH_INTERVAL_MS = 30000;
+const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
 let chartInstance = null;
 
 function setText(id, value) {
