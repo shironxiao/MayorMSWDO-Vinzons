@@ -129,16 +129,12 @@ body {
   gap: 14px;
 }
 
-.logo-badge {
+.header-logo {
   width: 46px;
   height: 46px;
-  border-radius: 12px;
-  background: var(--primary);
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 1.1rem;
-  display: grid;
-  place-items: center;
+  border-radius: 50%;
+  object-fit: contain;
+  background: #ffffff;
 }
 
 .header h1 {
