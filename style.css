@@ -33,7 +33,7 @@ body {
   min-height: 100vh;
   margin: -24px;
   padding: 24px;
-  background: linear-gradient(135deg, #6d28d9 0%, #7c3aed 48%, #ffffff 48.2%, #ffffff 100%);
+  background: linear-gradient(135deg, #581c87 0%, #581c87 48%, #f5f3ff 48.2%, #f5f3ff 100%);
   display: grid;
   place-items: center;
 }
@@ -50,7 +50,7 @@ body {
 }
 
 .login-card-header {
-  background: #4c1d95;
+  background: #581c87;
   padding: 36px 28px 30px;
   display: flex;
   flex-direction: column;
@@ -89,7 +89,7 @@ body {
 
 .login-btn {
   width: 100%;
-  background: #5b21b6;
+  background: #581c87;
   color: #ffffff;
   border: none;
   border-radius: 10px;
@@ -100,7 +100,7 @@ body {
 }
 
 .login-btn:hover {
-  background: #6d28d9;
+  background: #6b21a8;
 }
 
 .dashboard {
